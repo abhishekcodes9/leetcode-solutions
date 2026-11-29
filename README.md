@@ -155,4 +155,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0092-reverse-linked-list-ii](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0092-reverse-linked-list-ii/) | Medium |
 <!---LeetCode Topics End-->
