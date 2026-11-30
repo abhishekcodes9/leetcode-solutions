@@ -131,6 +131,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0225-implement-stack-using-queues](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0739-daily-temperatures](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
@@ -138,10 +139,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0041-first-missing-positive](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0041-first-missing-positive/) | Hard |
+| [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0739-daily-temperatures](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0739-daily-temperatures](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -159,4 +162,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0092-reverse-linked-list-ii/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
 <!---LeetCode Topics End-->
