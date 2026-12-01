@@ -140,6 +140,7 @@
 | ------- | ------- |
 | [0041-first-missing-positive](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0041-first-missing-positive/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -166,8 +167,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0085-maximal-rectangle](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0085-maximal-rectangle/) | Hard |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 <!---LeetCode Topics End-->
