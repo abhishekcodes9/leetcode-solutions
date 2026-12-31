@@ -196,6 +196,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0279-perfect-squares/) | Medium |
+| [0866-prime-palindrome](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0866-prime-palindrome/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,4 +209,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0279-perfect-squares/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0866-prime-palindrome](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0866-prime-palindrome/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0866-prime-palindrome](https://github.com/abhishekcodes9/leetcode-solutions/tree/main/0866-prime-palindrome/) | Medium |
 <!---LeetCode Topics End-->
